@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0b0914;
+  --bg-surface: #141122;
+  --bg-elevated: #1c1730;
+  --border-subtle: #27203f;
+  --accent-amethyst: #9d4edd;
+  --accent-vivid: #a855f7;
+  --accent-lavender: #c084fc;
+  --accent-cyan: #22d3ee;
+  --text-primary: #f8fafc;
+  --text-secondary: #a8a2c0;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  caret-color: var(--accent-lavender);
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Browser surfaces themed to the Amethyst palette */
+::selection {
+  background-color: rgba(157, 78, 221, 0.35);
+  color: #f8fafc;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-lavender);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0914;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27203f;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4c3b7a;
+}
